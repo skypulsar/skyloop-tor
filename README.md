@@ -1,4 +1,4 @@
-<!-- 🕒 Dernière modification : 09/08/2026 10:26 -->
+<!-- 🕒 Dernière modification : 09/08/2026 11:42 -->
 
 # 🧅 SkyLoop — le code, à nu
 
@@ -122,11 +122,17 @@ contenu, il n'anonymise pas le réseau.**
 en bout, y compris des messageries les plus sérieuses. Un serveur malveillant pourrait, en théorie,
 substituer les clés publiques à l'instant de la poignée de main et lire ensuite les deux côtés.
 
-La parade existe et elle est entre vos mains : **l'empreinte de sécurité**. Ouvrez une conversation,
-touchez « Empreinte de sécurité », et lisez-la à voix haute à votre correspondant, par un autre canal
-(au téléphone, en face à face). Si les deux empreintes sont identiques, personne ne s'est intercalé.
-Si elles diffèrent, arrêtez tout. Ce bouton n'est pas un gadget : **c'est lui qui transforme
-« faites-nous confiance » en « vérifiez vous-même ».**
+La parade existe et elle est entre vos mains : **l'empreinte de sécurité**. Depuis la version 2.16.0,
+elle s'affiche **d'office** à l'ouverture d'une conversation, sous un bandeau « ⚠️ Empreinte non
+vérifiée », et elle ne se replie qu'une fois la vérification faite. Lisez ce code à voix haute à votre
+correspondant, par un autre canal (au téléphone, en face à face). Identiques ? Personne ne s'est
+intercalé. Différentes ? Arrêtez tout.
+
+*Avant la 2.16.0, cette empreinte était repliée derrière deux clics et l'application affichait
+« chiffré de bout en bout » sur un canal jamais vérifié. C'était vrai et trompeur à la fois : le
+trafic est bien chiffré, mais rien ne prouvait encore que votre correspondant n'était pas le relais.
+On le corrige, et on l'écrit ici plutôt que de le taire — **c'est le genre de détail qu'un projet
+honnête publie sur lui-même.**
 
 **Un appareil compromis.** Si quelqu'un contrôle votre téléphone, il lit votre écran. Aucun chiffrement
 au monde ne protège d'un lecteur légitime. Rien ne protège non plus d'une capture d'écran par la
