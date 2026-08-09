@@ -1,4 +1,4 @@
-<!-- 🕒 Dernière modification : 09/08/2026 10:26 -->
+<!-- 🕒 Dernière modification : 09/08/2026 11:42 -->
 
 # 🛡️ Sécurité — modèle de menace et signalement
 
@@ -35,7 +35,7 @@ canaux.
 | Menace | Pourquoi, et ce que vous pouvez faire |
 |---|---|
 | **Analyse de trafic** | Le serveur et l'hébergeur savent qu'un canal est actif, quand, et quelle taille faisaient les blocs. SkyLoop chiffre le contenu, **il n'anonymise pas le réseau** — l'oignon du logo est une blague, pas du routage Tor. |
-| **Interception au moment de l'échange de clés** | Un serveur malveillant pourrait substituer les clés publiques pendant la poignée de main. **Parade : comparez l'empreinte de sécurité de vive voix**, par un autre canal. C'est la vérification qui rend le reste digne de confiance. |
+| **Interception au moment de l'échange de clés** | Le lien de jonction ne transporte que l'identifiant du canal : chacun reçoit la clé publique de l'autre **depuis le serveur**. Un relais malveillant pourrait donc donner ses propres clés aux deux camps et tout lire. **Parade : comparez l'empreinte de sécurité de vive voix**, par un autre canal — elle diffère alors sur les deux téléphones. Depuis la **2.16.0**, elle s'affiche d'office tant que la comparaison n'a pas eu lieu, au lieu d'attendre derrière deux clics. C'est la vérification qui rend tout le reste digne de confiance. |
 | **Un appareil compromis** | Logiciel espion, accès physique déverrouillé, épaule indiscrète : le chiffrement s'arrête là où commence votre écran. |
 | **Une capture d'écran d'en face** | C'est le propre d'une conversation : votre correspondant peut conserver ce que vous lui écrivez. Le mode éphémère efface des deux côtés, il n'empêche pas de photographier. |
 | **Un adversaire étatique ciblé** | Ce projet n'a pas cette prétention. Si votre vie dépend de votre messagerie, utilisez Signal — audité, financé, éprouvé — et pas le projet du soir d'une personne seule. |
