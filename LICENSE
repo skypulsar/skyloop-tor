@@ -1,0 +1,49 @@
+SkyLoop — Licence de consultation (source-available)
+Copyright (c) 2026 Antoine David / Skyloop. Tous droits réservés.
+🕒 Dernière modification : 09/08/2026 10:26
+
+Ce dépôt contient des EXTRAITS du code de l'application SkyLoop, publiés dans un but
+précis : permettre à quiconque de vérifier les affirmations de sécurité du projet.
+
+Ce n'est PAS un projet open source au sens de l'Open Source Initiative, et il ne sera
+pas présenté comme tel. Voici ce que cette licence autorise et ce qu'elle n'autorise pas.
+
+
+CE QUI EST EXPRESSÉMENT AUTORISÉ, SANS DEMANDER LA PERMISSION
+
+  1. Lire, télécharger et conserver ce code.
+  2. L'analyser, l'auditer, le tester, chercher des failles, en publier la critique —
+     y compris publiquement, y compris sévèrement.
+  3. En citer des extraits dans un article, un cours, une communication, un rapport de
+     sécurité ou un travail universitaire, avec mention de la source.
+  4. Le compiler ou l'exécuter localement à des fins d'étude et de vérification.
+
+Aucune de ces libertés ne peut être retirée. Signaler une faille de bonne foi
+n'exposera son auteur à aucune poursuite (voir SECURITY.md).
+
+
+CE QUI N'EST PAS AUTORISÉ SANS ACCORD ÉCRIT
+
+  1. Réutiliser ce code, en tout ou partie, dans un autre logiciel, distribué ou non,
+     commercial ou non.
+  2. Redistribuer ce code, modifié ou non, comme composant d'un produit.
+  3. Utiliser le nom « SkyLoop », son logo ou son identité visuelle pour désigner un
+     autre service, ou laisser croire à une affiliation.
+
+Pour toute demande : antoine@skyloop.fr — une réponse est plus probable qu'un refus,
+surtout si le projet est éducatif.
+
+
+ABSENCE DE GARANTIE
+
+CE LOGICIEL EST FOURNI « EN L'ÉTAT », SANS GARANTIE D'AUCUNE SORTE, EXPRESSE OU
+IMPLICITE, Y COMPRIS SANS GARANTIE DE QUALITÉ MARCHANDE, D'ADÉQUATION À UN USAGE
+PARTICULIER OU D'ABSENCE DE CONTREFAÇON. EN AUCUN CAS L'AUTEUR NE POURRA ÊTRE TENU
+RESPONSABLE D'UNE RÉCLAMATION, D'UN DOMMAGE OU D'UNE AUTRE RESPONSABILITÉ, QUE CE SOIT
+DANS LE CADRE D'UN CONTRAT, D'UN DÉLIT OU AUTREMENT, DÉCOULANT DE CE LOGICIEL OU DE
+SON UTILISATION.
+
+Cela vaut aussi, et surtout, pour la sécurité : ce code n'a fait l'objet d'AUCUN AUDIT
+EXTERNE INDÉPENDANT. Le publier est un acte de transparence, pas une certification.
+Si votre sécurité physique dépend de votre messagerie, utilisez un outil audité et
+financé pour cela — Signal, par exemple. Ce projet ne prétend pas à ce rôle.
